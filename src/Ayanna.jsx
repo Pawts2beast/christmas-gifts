@@ -295,7 +295,7 @@ export default function Ayanna() {
             <h1>
               HO HO <em>Ho</em>
             </h1>
-            <p className="intro">A Gift For Ayanna Azalia Adonai Blanchard</p>
+            <p className="intro">A Gift For Ayanna Azalia Adonia Blanchard</p>
 
             <div className="gift-container">
               <GiftBox onOpen={openGift} opening={stage === "opening"} />
